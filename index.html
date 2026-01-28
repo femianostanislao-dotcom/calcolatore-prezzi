@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Calcolatore Prezzi Fornitori</title>
+<script src="/static/script.js"></script>
+<style>
+body { font-family: Arial; background:#f4f6f8; margin:20px }
+.box { background:white; padding:15px; border-radius:10px; margin-bottom:15px; box-shadow:0 0 5px #ccc }
+button { padding:8px 14px; margin:5px; font-weight:bold }
+input { width:90px }
+h2 { margin-top:0 }
+table { width:100%; border-collapse:collapse }
+th,td { border:1px solid #ccc; padding:6px; text-align:center }
+th { background:#eee }
+</style>
+</head>
+<body>
+
+<h1>Calcolatore Prezzi Fornitori</h1>
+
+<div id="suppliers"></div>
+
+<button onclick="addSupplier()">➕ Aggiungi fornitore</button>
+<button onclick="calculate()">📊 Calcola risultati</button>
+<button onclick="makePDF()">📄 Genera PDF</button>
+
+<h2>PROSPETTO RISULTATI</h2>
+<pre id="summary"></pre>
+
+<table id="results">
+<thead>
+<tr>
+<th>Fornitore</th><th>Articolo</th><th>Colli</th><th>Kg</th>
+<th>€/Kg</th><th>€/Collo</th><th>Totale €</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+
+</body>
+</html>
